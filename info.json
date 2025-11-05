@@ -1,0 +1,98 @@
+{
+  "user_guide_file": "GRF_Right_Online App Guide.pdf",
+  "app_name": "GRF_Stride_Online",
+  "app_version": "0_1",
+  "app_id": "0300",
+  "version_id": "01",
+  "app_description": "GRF_Bilateral_Stable",
+  "parameters_setting": [
+    [
+      "Save Options",
+      {
+        "source": "save_mode",
+        "title": "Save Mode",
+        "type": "combo",
+        "validation": ["csv", "xlsx"],
+        "description": "Save file in specified format"
+      }
+    ],
+    [
+      "User Info",
+      {
+        "source": "weight",
+        "title": "Subject Weight (Kg)",
+        "type": "float",
+        "validation": [45, 90],
+        "description": "Subject Weight (Kg)"
+      },
+      {
+        "source": "height",
+        "title": "Subject Height (m)",
+        "type": "float",
+        "validation": [0, 2],
+        "description": "Subject Height (m)"
+      },
+      {
+        "source": "age",
+        "title": "Subject Age",
+        "type": "int",
+        "validation": [20, 100],
+        "description": "Subject Age"
+      }
+    ],
+    [
+      "Step Settings",
+      {
+        "source": "step_sensitivity",
+        "title": "Step Sensitivity",
+        "type": "int",
+        "validation": [20, 150],
+        "description": "Gyroscope threshold for step detection (degrees)"
+      }
+    ],
+    [
+      "Feedback Settings",
+      {
+        "source": "feedback_enabled",
+        "title": "Feedback On",
+        "type": "bool",
+        "description": "Enable/Disable feedback"
+      },
+      {
+        "source": "max_threshold",
+        "title": "Max Threshold",
+        "type": "float",
+        "validation": [0, 1500],
+        "description": "Maximum threshold for feedback"
+      },
+      {
+        "source": "min_threshold",
+        "title": "Min Threshold",
+        "type": "float",
+        "validation": [0, 1500],
+        "description": "Minimum threshold for feedback"
+      },
+      {
+        "source": "feedback_target",
+        "title": "Feedback target",
+        "type": "combo",
+        "validation": ["LGRF_x", "LGRF_y", "LGRF_z", "RGRF_x", "RGRF_y", "RGRF_z"],
+        "description": "Target for feedback"
+      }
+    ]
+  ],
+  "user_fields": [
+    { "name": "time",        "data_type": "float", "size": 1 },
+    { "name": "LGRF_x",      "data_type": "float", "size": 1 },
+    { "name": "LGRF_y",      "data_type": "float", "size": 1 },
+    { "name": "LGRF_z",      "data_type": "float", "size": 1 },
+    { "name": "RGRF_x",      "data_type": "float", "size": 1 },
+    { "name": "RGRF_y",      "data_type": "float", "size": 1 },
+    { "name": "RGRF_z",      "data_type": "float", "size": 1 },
+    { "name": "Stance_Flag", "data_type": "int",   "size": 1 },
+    { "name": "gait_phase",  "data_type": "int",   "size": 1 }
+  ],
+  "sensors": ["L_FOOT", "R_FOOT", "L_SHANK", "R_SHANK", "PELVIS"],
+  "feedback": [],
+  "feedback_duration": 0.5
+}

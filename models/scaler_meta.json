@@ -1,0 +1,38 @@
+{
+  "sensor_types": [
+    "Accel",
+    "Gyro"
+  ],
+  "sensor_columns": [
+    "imu_AccelX_L_FOOT",
+    "imu_AccelY_L_FOOT",
+    "imu_AccelZ_L_FOOT",
+    "imu_GyroX_L_FOOT",
+    "imu_GyroY_L_FOOT",
+    "imu_GyroZ_L_FOOT",
+    "imu_AccelX_R_FOOT",
+    "imu_AccelY_R_FOOT",
+    "imu_AccelZ_R_FOOT",
+    "imu_GyroX_R_FOOT",
+    "imu_GyroY_R_FOOT",
+    "imu_GyroZ_R_FOOT",
+    "imu_AccelX_L_SHANK",
+    "imu_AccelY_L_SHANK",
+    "imu_AccelZ_L_SHANK",
+    "imu_GyroX_L_SHANK",
+    "imu_GyroY_L_SHANK",
+    "imu_GyroZ_L_SHANK",
+    "imu_AccelX_R_SHANK",
+    "imu_AccelY_R_SHANK",
+    "imu_AccelZ_R_SHANK",
+    "imu_GyroX_R_SHANK",
+    "imu_GyroY_R_SHANK",
+    "imu_GyroZ_R_SHANK",
+    "imu_AccelX_PELVIS",
+    "imu_AccelY_PELVIS",
+    "imu_AccelZ_PELVIS",
+    "imu_GyroX_PELVIS",
+    "imu_GyroY_PELVIS",
+    "imu_GyroZ_PELVIS"
+  ]
+}

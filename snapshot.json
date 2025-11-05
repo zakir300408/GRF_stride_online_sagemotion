@@ -1,0 +1,21 @@
+{
+  "age": 30,
+  "feedback_enabled": false,
+  "feedback_target": "LGRF_z",
+  "height": 1.78,
+  "last_connect_feedback": [],
+  "last_connect_sensors": [
+    "88:6B:0F:4F:A2:23",
+    "88:6B:0F:4F:A0:97",
+    "88:6B:0F:4F:A0:E0",
+    "88:6B:0F:4F:7D:FB",
+    "88:6B:0F:4F:A0:80"
+  ],
+  "local_time": "2025-10-21-21-30-11",
+  "max_threshold": 700,
+  "min_threshold": 600,
+  "save_mode": "csv",
+  "step_sensitivity": 50,
+  "trial_name": "Zakir54",
+  "weight": 69
+}
